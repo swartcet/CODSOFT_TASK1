@@ -1,40 +1,69 @@
 # CODSOFT Internship – Task 1
 ## Data Cleaning and Preprocessing
 
-### Project Overview
-This project focuses on cleaning and preprocessing the Titanic dataset using Python and Pandas.
+### 1. Project Overview
+This project focuses on cleaning and preprocessing the Titanic passenger dataset using Python.
 
-The objective is to identify and handle missing values, remove duplicate records, inspect data types, and prepare a clean dataset for further analysis.
+The objective is to identify missing values, handle duplicate records, inspect data types, and prepare a clean dataset for further analysis.
 
-### Dataset
+### 2. Dataset Information
 - Dataset: Titanic Dataset
 - Original records: 891
 - Original columns: 15
+- Source: Seaborn Titanic Dataset
 
-### Tools and Technologies
+### 3. Technologies Used
 - Python
 - Pandas
 - NumPy
 - Google Colab
 
-### Data Cleaning Steps
-1. Imported the dataset using Pandas.
-2. Identified missing values in the dataset.
-3. Identified and removed duplicate records.
-4. Filled missing age values using the median.
-5. Filled missing embarked and embark_town values using the mode.
-6. Removed the deck column due to excessive missing values.
-7. Verified column data types.
-8. Exported the cleaned dataset as a CSV file.
+### 4. Data Cleaning Process
 
-### Files Included
-- `CODSOFT_Task1_Data_Cleaning.ipynb` – Python notebook containing the cleaning process.
-- `cleaned_titanic.csv` – Cleaned dataset.
+**Step 1: Data Inspection**
+- Loaded the dataset using Pandas.
+- Examined the first five records.
+- Checked dataset dimensions and column data types.
 
-### Outcome
-The dataset was cleaned and prepared for further exploratory data analysis.
+**Step 2: Missing Value Detection**
+Identified missing values in:
+- Age
+- Embarked
+- Embark_town
+- Deck
 
-### Internship
-CodSoft Data Analytics Internship
+**Step 3: Duplicate Removal**
+- Identified 107 exact duplicate rows.
+- Removed exact duplicates before imputing missing values.
 
-**Task 1: Data Cleaning and Preprocessing**
+**Step 4: Missing Value Treatment**
+- Replaced missing age values with the median.
+- Replaced missing embarked values with the mode.
+- Replaced missing embark_town values with the mode.
+- Dropped the deck column due to excessive missing values.
+
+**Step 5: Data Type Verification**
+- Inspected numerical, categorical and Boolean columns.
+- Confirmed that the existing data types were appropriate.
+
+### 5. Final Results
+
+| Metric | Result |
+|---|---:|
+| Final rows | 784 |
+| Final columns | 14 |
+| Missing values | 0 |
+| Exact duplicates removed | 107 |
+| Duplicates after imputation | 4 |
+
+Note: Four records appear identical after imputation. They were retained because imputation can make originally distinct records identical.
+
+### 6. Project Files
+- CODSOFT_Task1_Data_Cleaning.ipynb – Complete Python notebook.
+- cleaned_titanic.csv – Final cleaned dataset.
+
+### 7. Conclusion
+The Titanic dataset was successfully cleaned and prepared for further analysis. Missing values were handled, exact duplicate records were removed, and data types were verified.
+
+**Internship:** CodSoft Data Analytics Internship  
+**Task:** Data Cleaning and Preprocessing
